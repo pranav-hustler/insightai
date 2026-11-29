@@ -6,6 +6,12 @@ InsightAI is a full-stack Retrieval-Augmented Generation (RAG) and multi-agent d
 
 It enables users to upload multiple research PDFs, run semantic and hybrid search, ask evidence-backed questions with verified page citations, compare methodologies and findings across papers, and evaluate retrieval quality across configurations.
 
+### Live Deployment (Railway)
+
+- **Web Application:** https://frontend-production-f157fdfc.up.railway.app
+- **API Docs (Swagger):** https://frontend-production-f157fdfc.up.railway.app/docs
+- **Health Check:** https://frontend-production-f157fdfc.up.railway.app/api/health
+
 ---
 
 ## Core Features
